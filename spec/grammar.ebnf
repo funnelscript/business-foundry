@@ -70,7 +70,7 @@ MultiplicativeOperator ::= "*" | "/" ;
 SampleExpression      ::= "sample" ("bernoulli" "(" SampleArgument ")"
                         | "uniform" "(" SampleArgument "," SampleArgument ")") ;
 SampleArgument        ::= SignedNumber | PayloadReference | Identifier ;
-EmitStatement         ::= "emit" Identifier ("(" EventArgList? ")")? ("after" SignedNumber)? ";" ;
+EmitStatement         ::= "emit" Identifier ("(" EventArgList? ")")? ("after" (SignedNumber | StateExpression))? ";" ;
 EventArgList          ::= EventArgument ("," EventArgument)* ;
 EventArgument         ::= Identifier "=" StateExpression ;
 StateExpression       ::= AdditiveExpression ;
